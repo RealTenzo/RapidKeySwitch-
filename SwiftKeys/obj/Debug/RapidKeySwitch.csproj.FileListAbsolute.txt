@@ -1,0 +1,15 @@
+D:\Sources\SwiftKeys\SwiftKeys\obj\Debug\RapidKeySwitch.csproj.AssemblyReference.cache
+D:\Sources\SwiftKeys\SwiftKeys\obj\Debug\RapidKeySwitch.Main.resources
+D:\Sources\SwiftKeys\SwiftKeys\obj\Debug\RapidKeySwitch.Properties.Resources.resources
+D:\Sources\SwiftKeys\SwiftKeys\obj\Debug\RapidKeySwitch.csproj.GenerateResource.cache
+D:\Sources\SwiftKeys\SwiftKeys\obj\Debug\RapidKeySwitch.csproj.CoreCompileInputs.cache
+D:\Sources\SwiftKeys\SwiftKeys\bin\Debug\RapidKeySwitch.exe.config
+D:\Sources\SwiftKeys\SwiftKeys\bin\Debug\RapidKeySwitch.exe
+D:\Sources\SwiftKeys\SwiftKeys\bin\Debug\RapidKeySwitch.pdb
+D:\Sources\SwiftKeys\SwiftKeys\obj\Debug\RapidKeySwitch.exe
+D:\Sources\SwiftKeys\SwiftKeys\obj\Debug\RapidKeySwitch.pdb
+D:\Sources\SwiftKeys\SwiftKeys\obj\Debug\RapidKeySwitch.exe.config
+D:\Sources\SwiftKeys\SwiftKeys\bin\Debug\Newtonsoft.Json.xml
+D:\Sources\SwiftKeys\SwiftKeys\obj\Debug\RapidKey.270FEA2A.Up2Date
+D:\Sources\SwiftKeys\SwiftKeys\obj\Debug\RapidKeySwitch.csproj.Fody.CopyLocal.cache
+D:\Sources\SwiftKeys\SwiftKeys\obj\Debug\RapidKeySwitch.csproj.Fody.RuntimeCopyLocal.cache

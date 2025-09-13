@@ -1,0 +1,11 @@
+D:\Sources\SwiftKeys\SwiftKeys\bin\Debug\SwiftKeys.exe.config
+D:\Sources\SwiftKeys\SwiftKeys\bin\Debug\SwiftKeys.exe
+D:\Sources\SwiftKeys\SwiftKeys\bin\Debug\SwiftKeys.pdb
+D:\Sources\SwiftKeys\SwiftKeys\obj\Debug\SwiftKeys.csproj.AssemblyReference.cache
+D:\Sources\SwiftKeys\SwiftKeys\obj\Debug\SwiftKeys.Main.resources
+D:\Sources\SwiftKeys\SwiftKeys\obj\Debug\SwiftKeys.Properties.Resources.resources
+D:\Sources\SwiftKeys\SwiftKeys\obj\Debug\SwiftKeys.csproj.GenerateResource.cache
+D:\Sources\SwiftKeys\SwiftKeys\obj\Debug\SwiftKeys.csproj.CoreCompileInputs.cache
+D:\Sources\SwiftKeys\SwiftKeys\obj\Debug\SwiftKeys.exe
+D:\Sources\SwiftKeys\SwiftKeys\obj\Debug\SwiftKeys.pdb
+D:\Sources\SwiftKeys\SwiftKeys\obj\Debug\SwiftKeys.exe.config
